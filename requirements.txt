@@ -1,0 +1,14 @@
+transformers
+datasets
+tensorflow
+scikit-learn
+nltk
+spacy
+matplotlib
+pandas
+gradio
+torch
+accelerate
+
+
+# source venv/bin/activate

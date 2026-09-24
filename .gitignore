@@ -1,0 +1,11 @@
+# Large model weights - exceed GitHub's 100MB file limit, host separately
+# (Google Drive / Hugging Face Hub) and link from README.md
+trained_models/model_neural_net.keras
+trained_models/distilbert_fake_news_final/
+
+# Local environment / caches
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/
