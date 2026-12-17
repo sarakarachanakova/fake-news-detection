@@ -1,0 +1,11 @@
+# Environment for evaluate_external.py (tested on Intel macOS, Python 3.9).
+# PyTorch 2.2.2 and TensorFlow 2.16 are the last releases with Intel-macOS wheels.
+#   python3 -m venv venv-eval
+#   venv-eval/bin/pip install -r requirements-eval.txt
+numpy<2
+tensorflow==2.16.2
+torch==2.2.2
+transformers==4.46.3
+scikit-learn==1.6.1
+pandas
+joblib
